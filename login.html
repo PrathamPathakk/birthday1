@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Priyanshi Didi ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --champagne: #EAD5C3;
+            --rose: #C58D83;
+            --espresso: #49332F;
+            --card: color-mix(in srgb, #C58D83 48%, #EAD5C3);
+            --field: color-mix(in srgb, #EAD5C3 82%, #fff);
+            --serif: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+            --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html, body { min-height: 100%; }
+
+        body {
+            font-family: var(--sans);
+            color: var(--espresso);
+            background-color: var(--champagne);
+            min-height: 100vh;
+            min-height: 100dvh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 32px 16px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* ---------- Background: satin texture + soft light ---------- */
+        .silk {
+            position: fixed;
+            inset: 0;
+            z-index: 0;
+            pointer-events: none;
+            background:
+                radial-gradient(ellipse 70% 55% at 18% 12%, rgba(255,255,255,.55), transparent 60%),
+                radial-gradient(ellipse 60% 50% at 88% 90%, rgba(197,141,131,.32), transparent 65%),
+                repeating-linear-gradient(115deg, rgba(255,255,255,.14) 0 2px, rgba(197,141,131,.05) 2px 9px, rgba(255,255,255,.10) 9px 14px, transparent 14px 40px),
+                repeating-linear-gradient(62deg, rgba(197,141,131,.07) 0 1px, transparent 1px 26px);
+        }
+        .silk::after {
+            content: "";
+            position: absolute;
+            top: -20%; left: -40%;
+            width: 60%; height: 140%;
+            background: linear-gradient(100deg, transparent, rgba(255,255,255,.28), transparent);
+            transform: skewX(-18deg);
+            animation: sheen 14s ease-in-out infinite;
+            will-change: transform;
+        }
+        @keyframes sheen {
+            0%, 100% { transform: translateX(0) skewX(-18deg); opacity: 0; }
+            50% { transform: translateX(260%) skewX(-18deg); opacity: 1; }
+        }
+
+        .frame {
+            position: fixed;
+            inset: 14px;
+            border: 1px solid rgba(197,141,131,.6);
+            border-radius: 6px;
+            pointer-events: none;
+            z-index: 1;
+        }
+        .frame::before {
+            content: "";
+            position: absolute;
+            inset: 6px;
+            border: 1px solid rgba(197,141,131,.3);
+            border-radius: 3px;
+        }
+
+        .corner {
+            position: fixed;
+            width: 92px; height: 92px;
+            z-index: 1;
+            pointer-events: none;
+            color: var(--rose);
+            opacity: .85;
+        }
+        .corner.tl { top: 22px; left: 22px; }
+        .corner.tr { top: 22px; right: 22px; transform: scaleX(-1); }
+        .corner.bl { bottom: 22px; left: 22px; transform: scaleY(-1); }
+        .corner.br { bottom: 22px; right: 22px; transform: scale(-1, -1); }
+
+        #bg-elements {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            overflow: hidden;
+        }
+        .particle {
+            position: absolute;
+            bottom: -20px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #fff 0%, var(--rose) 55%, transparent 72%);
+            opacity: 0;
+            animation: rise linear infinite;
+        }
+        .spark {
+            position: absolute;
+            bottom: -20px;
+            color: var(--rose);
+            opacity: 0;
+            animation: rise linear infinite;
+        }
+        @keyframes rise {
+            0% { transform: translateY(0) translateX(0); opacity: 0; }
+            15% { opacity: .75; }
+            85% { opacity: .5; }
+            100% { transform: translateY(-110vh) translateX(26px); opacity: 0; }
+        }
+
+        /* ---------- Card ---------- */
+        .login-card {
+            position: relative;
+            z-index: 10;
+            width: 100%;
+            max-width: 440px;
+            padding: 46px 40px 34px;
+            text-align: center;
+            border-radius: 28px;
+            background:
+                linear-gradient(150deg, rgba(255,255,255,.34) 0%, rgba(255,255,255,0) 42%),
+                linear-gradient(180deg, var(--card), color-mix(in srgb, #C58D83 62%, #EAD5C3));
+            border: 1px solid rgba(255,255,255,.55);
+            box-shadow:
+                0 0 0 6px rgba(197,141,131,.16),
+                0 30px 60px -20px rgba(73,51,47,.38),
+                0 12px 24px -12px rgba(73,51,47,.22),
+                inset 0 1px 0 rgba(255,255,255,.7);
+        }
+        .login-card::before {
+            content: "";
+            position: absolute;
+            inset: 9px;
+            border: 1px solid rgba(73,51,47,.22);
+            border-radius: 20px;
+            pointer-events: none;
+        }
+
+        .crest {
+            display: block;
+            margin: 0 auto 14px;
+            width: 64px; height: 64px;
+            color: var(--espresso);
+        }
+
+        .header-title {
+            font-family: var(--serif);
+            font-weight: 600;
+            font-size: clamp(2rem, 6.2vw, 2.55rem);
+            line-height: 1.08;
+            letter-spacing: .005em;
+            color: var(--espresso);
+            margin-bottom: 14px;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin: 0 auto 16px;
+            max-width: 220px;
+            color: var(--espresso);
+        }
+        .divider::before, .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, rgba(73,51,47,.55));
+        }
+        .divider::after { transform: scaleX(-1); }
+        .divider svg { width: 12px; height: 12px; }
+
+        .sub-header {
+            font-family: var(--serif);
+            font-style: italic;
+            font-weight: 500;
+            font-size: 1.14rem;
+            line-height: 1.45;
+            color: var(--espresso);
+            max-width: 330px;
+            margin: 0 auto 30px;
+        }
+
+        .input-group {
+            text-align: left;
+            margin-bottom: 18px;
+        }
+        .input-group label {
+            display: block;
+            font-size: .82rem;
+            font-weight: 500;
+            letter-spacing: .02em;
+            margin: 0 4px 7px;
+            color: var(--espresso);
+            transition: transform .3s ease;
+        }
+        .input-group:focus-within label { transform: translateX(3px); }
+
+        .field {
+            position: relative;
+        }
+        input {
+            width: 100%;
+            padding: 14px 16px;
+            font: 400 .95rem var(--sans);
+            color: var(--espresso);
+            background: var(--field);
+            border: 1px solid rgba(73,51,47,.28);
+            border-radius: 14px;
+            outline: none;
+            transition: border-color .3s ease, box-shadow .35s ease, background-color .3s ease, transform .3s ease;
+        }
+        input::placeholder { color: rgba(73,51,47,.62); }
+        input:hover { border-color: rgba(73,51,47,.55); }
+        input:focus {
+            background: #fff8f2;
+            border-color: var(--espresso);
+            box-shadow: 0 0 0 4px rgba(197,141,131,.45), 0 8px 18px -8px rgba(73,51,47,.35);
+            transform: translateY(-1px);
+        }
+        input.invalid { border-color: var(--espresso); box-shadow: 0 0 0 3px rgba(73,51,47,.22); }
+        #password { padding-right: 52px; }
+
+        .toggle-pw {
+            position: absolute;
+            top: 50%; right: 8px;
+            transform: translateY(-50%);
+            width: 38px; height: 38px;
+            display: grid;
+            place-items: center;
+            background: transparent;
+            border: 0;
+            border-radius: 10px;
+            color: var(--espresso);
+            cursor: pointer;
+            transition: background-color .25s ease;
+        }
+        .toggle-pw:hover { background: rgba(197,141,131,.35); }
+        .toggle-pw:focus-visible, .login-btn:focus-visible {
+            outline: 2px solid var(--espresso);
+            outline-offset: 3px;
+        }
+        .toggle-pw svg { width: 20px; height: 20px; }
+        .toggle-pw .eye-off { display: none; }
+        .toggle-pw.showing .eye { display: none; }
+        .toggle-pw.showing .eye-off { display: block; }
+
+        .login-btn {
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+            margin-top: 10px;
+            padding: 16px;
+            font: 600 1.17rem var(--serif);
+            letter-spacing: .04em;
+            color: var(--espresso);
+            background: linear-gradient(135deg, #CE9A90 0%, var(--rose) 50%, #BB8077 100%);
+            border: 1px solid rgba(73,51,47,.6);
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 22px -10px rgba(73,51,47,.55), inset 0 1px 0 rgba(255,255,255,.45);
+            transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;
+        }
+        .login-btn::after {
+            content: "";
+            position: absolute;
+            top: 0; left: -80%;
+            width: 50%; height: 100%;
+            background: linear-gradient(100deg, transparent, rgba(255,255,255,.5), transparent);
+            transform: skewX(-20deg);
+            transition: left .7s ease;
+        }
+        .login-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 28px -12px rgba(73,51,47,.6), inset 0 1px 0 rgba(255,255,255,.55);
+        }
+        .login-btn:hover::after { left: 130%; }
+        .login-btn:active { transform: translateY(0) scale(.99); }
+
+        .error-message {
+            display: none;
+            margin-top: 16px;
+            padding: 10px 14px;
+            font-size: .84rem;
+            line-height: 1.4;
+            font-weight: 500;
+            color: var(--espresso);
+            background: rgba(234,213,195,.75);
+            border: 1px solid rgba(73,51,47,.4);
+            border-radius: 12px;
+        }
+
+        .footer-text {
+            margin-top: 28px;
+            font-size: .8rem;
+            line-height: 1.5;
+            font-weight: 500;
+            color: var(--espresso);
+        }
+        .footer-text .heart { display: inline-block; width: 11px; height: 11px; vertical-align: -1px; margin-left: 3px; color: var(--espresso); }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-8px); }
+            75% { transform: translateX(8px); }
+        }
+
+        /* ---------- Single orchestrated entrance ---------- */
+        .login-card { animation: cardIn 1.1s cubic-bezier(.2,.8,.2,1) both; }
+        @keyframes cardIn {
+            from { opacity: 0; transform: translateY(22px) scale(.975); }
+            to { opacity: 1; transform: none; }
+        }
+        .login-card > * { animation: fadeIn .9s ease both; }
+        .login-card > *:nth-child(1) { animation-delay: .35s; }
+        .login-card > *:nth-child(2) { animation-delay: .5s; }
+        .login-card > *:nth-child(3) { animation-delay: .6s; }
+        .login-card > *:nth-child(4) { animation-delay: .7s; }
+        .login-card > *:nth-child(5) { animation-delay: .8s; }
+        .login-card > *:nth-child(6) { animation-delay: .9s; }
+        .login-card > *:nth-child(n+7) { animation-delay: 1s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        .corner, .frame { animation: fadeIn 1.6s ease .2s both; }
+
+        @media (max-width: 640px) {
+            .corner { width: 64px; height: 64px; }
+            .corner.tl, .corner.tr { top: 20px; }
+            .corner.bl, .corner.br { bottom: 20px; }
+            .corner.tl, .corner.bl { left: 20px; }
+            .corner.tr, .corner.br { right: 20px; }
+        }
+        @media (max-width: 480px) {
+            body { padding: 36px 20px; }
+            .login-card { padding: 38px 24px 28px; border-radius: 24px; }
+            .login-card::before { border-radius: 16px; }
+        }
+        @media (max-height: 700px) { .crest { display: none; } }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+            .particle, .spark { display: none; }
+        }
+    </style>
+<style id="swipe-theme">:root{--sc-bg:#49332F;--sc-fg:#FFF6EE;--sc-accent:#F3DCC4;--sc-bg2:#FFF6EE;--sc-fg2:#49332F;--sc-font:'Cormorant Garamond',Georgia,serif}</style>
+<style id="intro-style">
+#intro{position:fixed;inset:0;z-index:100;overflow:hidden;color:var(--espresso);font-family:var(--sans);transition:opacity .7s ease,transform .7s ease}
+#intro.leave{opacity:0;transform:scale(1.03);pointer-events:none}
+body.intro-on .login-card{opacity:0;visibility:hidden;animation:none}
+#intro .slide{position:absolute;inset:0;display:flex;padding:36px 16px 118px;overflow-y:auto;text-align:center;opacity:0;transform:translateX(70px);
+ transition:opacity .5s ease,transform .65s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+#intro .slide.is-before{transform:translateX(-70px)}
+#intro .slide.is-active{opacity:1;transform:none;pointer-events:auto}
+#intro .inner{position:relative;margin:auto;width:100%;max-width:440px;padding:40px 32px 32px;border-radius:28px;display:flex;flex-direction:column;align-items:center;
+ background:linear-gradient(150deg,rgba(255,255,255,.34) 0%,rgba(255,255,255,0) 42%),linear-gradient(180deg,var(--card),color-mix(in srgb,#C58D83 62%,#EAD5C3));
+ border:1px solid rgba(255,255,255,.55);
+ box-shadow:0 0 0 6px rgba(197,141,131,.16),0 30px 60px -20px rgba(73,51,47,.38),0 12px 24px -12px rgba(73,51,47,.22),inset 0 1px 0 rgba(255,255,255,.7)}
+#intro .inner::before{content:"";position:absolute;inset:9px;border:1px solid rgba(73,51,47,.22);border-radius:20px;pointer-events:none}
+#intro .big{font:600 clamp(2.3rem,10vw,3.2rem)/1.06 var(--serif);color:var(--espresso);margin-bottom:14px}
+#intro h2{font:600 clamp(1.9rem,7vw,2.4rem)/1.1 var(--serif);color:var(--espresso);margin-bottom:14px}
+#intro .sub{font:italic 500 1.2rem/1.45 var(--serif);color:var(--espresso);max-width:320px;margin:0 auto 6px}
+#intro .sign{font:600 1.1rem var(--serif);color:var(--espresso);margin-bottom:4px}
+#intro .note{position:relative;margin-top:22px;text-align:left;padding:20px 18px 14px;border:2px solid #B3261E;border-radius:16px;background:rgba(255,246,240,.82);color:#9a1b14;font-weight:500;font-size:.88rem;line-height:1.5}
+#intro .note b{position:absolute;top:-13px;left:16px;padding:2px 12px;border-radius:99px;background:#B3261E;color:#fff;font-size:.8rem;font-weight:600}
+#intro .cam{position:relative;width:min(250px,100%);aspect-ratio:4/3;margin:4px 0 18px;border:3px solid var(--espresso);border-radius:20px;overflow:hidden;
+ background:linear-gradient(160deg,#5b403a,#2c1d1a);box-shadow:0 16px 30px -14px rgba(73,51,47,.6)}
+#intro .cam>*{position:absolute;inset:0;display:grid;place-items:center}
+#intro .face{font-size:3.4rem}
+#intro .hand{font-size:7rem}
+#intro .hand i{position:absolute;left:50%;top:56%;width:18px;height:18px;margin:-9px;border-radius:50%;background:#FFD23F;border:2px solid #fff;animation:ping 1.6s ease-out infinite}
+#intro .zone{inset:12px;border:2px dashed rgba(234,213,195,.85);border-radius:12px;display:block}
+#intro .sweep{font-size:4.2rem;animation:sweep 1.1s ease-in-out infinite alternate}
+#intro .sweep i{position:absolute;left:50%;top:56%;width:14px;height:14px;margin:-7px;border-radius:50%;background:#FFD23F;border:2px solid #fff}
+#intro .arrows{display:flex;justify-content:space-between;align-items:flex-end;padding:0 12px 8px;color:var(--champagne);font-size:1.5rem}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(255,210,63,.8)}100%{box-shadow:0 0 0 22px rgba(255,210,63,0)}}
+@keyframes sweep{from{transform:translateX(-48px)}to{transform:translateX(48px)}}
+#intro .nav{position:absolute;left:0;right:0;bottom:24px;display:flex;flex-direction:column;align-items:center;gap:14px}
+#intro .dots{display:flex;gap:8px}
+#intro .dots span{width:9px;height:9px;border-radius:50%;background:rgba(73,51,47,.28);transition:all .3s}
+#intro .dots span.on{width:26px;border-radius:9px;background:var(--espresso)}
+#intro .go{padding:14px 44px;font:600 1.17rem var(--serif);letter-spacing:.04em;color:var(--espresso);cursor:pointer;
+ background:linear-gradient(135deg,#CE9A90 0%,var(--rose) 50%,#BB8077 100%);border:1px solid rgba(73,51,47,.6);border-radius:50px;
+ box-shadow:0 10px 22px -10px rgba(73,51,47,.55),inset 0 1px 0 rgba(255,255,255,.45);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+#intro .go:hover{transform:translateY(-2px);box-shadow:0 16px 28px -12px rgba(73,51,47,.6),inset 0 1px 0 rgba(255,255,255,.55)}
+#intro .go:focus-visible{outline:2px solid var(--espresso);outline-offset:3px}
+#intro .cam>.vzone{inset:12px;display:block;border:2px dashed rgba(234,213,195,.85);border-radius:12px}
+#intro .cam>.vsweep{font-size:4.2rem;animation:vsweep 1.5s ease-in-out infinite alternate}
+#intro .vsweep i{position:absolute;left:50%;top:24%;width:14px;height:14px;margin:-7px;border-radius:50%;background:#FFD23F;border:2px solid #fff}
+#intro .cam>.varrows{inset:0 auto 0 14px;width:26px;display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:16px 0;color:var(--champagne);font-size:1.5rem;line-height:1}
+#intro .cam>.vpage{inset:20px 18px 20px auto;width:54px;display:block;overflow:hidden;border-radius:8px;background:rgba(255,246,238,.94);box-shadow:0 6px 14px -6px rgba(0,0,0,.5)}
+#intro .vpage i{display:block;width:100%;height:230%;background:repeating-linear-gradient(180deg,transparent 0 9px,rgba(73,51,47,.55) 9px 13px,transparent 13px 22px);animation:vpage 1.5s ease-in-out infinite alternate}
+#intro .vcap{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:0 0 10px}
+#intro .vcap span{padding:4px 12px;border-radius:99px;font:600 .82rem var(--sans);color:var(--espresso);background:rgba(255,246,238,.7);border:1px solid rgba(73,51,47,.35)}
+@keyframes vsweep{from{transform:translateY(-36px)}to{transform:translateY(36px)}}
+@keyframes vpage{from{transform:translateY(0)}to{transform:translateY(-22%)}}
+@media (prefers-reduced-motion:reduce){#intro .cam>.vsweep,#intro .vpage i{animation:none}}
+body #hs-dock{left:14px;right:auto}
+@media (max-width:520px){body #hs-dock{left:8px;right:auto}#intro .inner{padding:36px 22px 26px}}
+@media (prefers-reduced-motion:reduce){#intro .sweep,#intro .hand i{animation:none}#intro,#intro .slide{transition:none}}
+</style>
+</head>
+<body class="intro-on">
+<div id="intro" role="dialog" aria-label="Welcome">
+  <section class="slide is-active"><div class="inner">
+    <svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><g transform="translate(32 30)"><ellipse cx="0" cy="-12" rx="5" ry="10"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(60)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(120)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(240)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(300)"/><circle r="3.2" fill="currentColor" stroke="none"/></g><path d="M6 58c8-4 14-4 26 0 12-4 18-4 26 0" opacity=".6"/></svg>
+    <h1 class="big">Made by your lovely annoying brother</h1>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+    <p class="sub">Forgive him if anything feels difficult.</p>
+    <p class="sign">Pratham</p>
+    <p class="note"><b>Note</b>This website is very smart. Turn pages by swiping: keep your open hand in front of the camera, at least 0.7 m away, just like you showed my dear jiju while shouting. Not a slap, only a front hand!</p>
+  </div></section>
+  <section class="slide"><div class="inner">
+    <svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><g transform="translate(32 30)"><ellipse cx="0" cy="-12" rx="5" ry="10"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(60)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(120)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(240)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(300)"/><circle r="3.2" fill="currentColor" stroke="none"/></g><path d="M6 58c8-4 14-4 26 0 12-4 18-4 26 0" opacity=".6"/></svg>
+    <h2>Look for the yellow dot</h2>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+    <div class="cam" aria-hidden="true"><div class="face">🙂</div><div class="hand">✋<i></i></div></div>
+    <p class="sub">Camera shows on the left. Keep your hand right in front of it and cover your face.</p>
+  </div></section>
+  <section class="slide"><div class="inner">
+    <svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><g transform="translate(32 30)"><ellipse cx="0" cy="-12" rx="5" ry="10"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(60)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(120)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(240)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(300)"/><circle r="3.2" fill="currentColor" stroke="none"/></g><path d="M6 58c8-4 14-4 26 0 12-4 18-4 26 0" opacity=".6"/></svg>
+    <h2>Swipe left and right, fast</h2>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+    <div class="cam" aria-hidden="true"><div class="zone"></div><div class="sweep">✋<i></i></div><div class="arrows"><span>←</span><span>→</span></div></div>
+    <p class="sub">Stay inside the box. Don’t cross the edge.</p>
+  </div></section>
+  <section class="slide"><div class="inner">
+    <svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true"><g transform="translate(32 30)"><ellipse cx="0" cy="-12" rx="5" ry="10"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(60)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(120)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(180)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(240)"/><ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(300)"/><circle r="3.2" fill="currentColor" stroke="none"/></g><path d="M6 58c8-4 14-4 26 0 12-4 18-4 26 0" opacity=".6"/></svg>
+    <h2>Scroll with two fingers</h2>
+    <div class="divider" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg></div>
+    <div class="vcap" aria-hidden="true"><span>✌ index + middle up</span><span>ring + pinky folded</span></div>
+    <div class="cam" aria-hidden="true"><div class="vzone"></div><div class="vsweep">✌<i></i></div><div class="varrows"><span>↑</span><span>↓</span></div><div class="vpage"><i></i></div></div>
+    <p class="sub">Move your hand down to scroll down, up to scroll up. Stay inside the box.</p>
+  </div></section>
+  <div class="nav"><div class="dots" aria-hidden="true"><span class="on"></span><span></span><span></span><span></span></div><button type="button" class="go" id="introGo">Next</button></div>
+</div>
+
+
+    <div class="silk" aria-hidden="true"></div>
+    <div class="frame" aria-hidden="true"></div>
+
+    <!-- Corner flourishes -->
+    <svg class="corner tl" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 96V30C4 15 15 4 30 4H96"/>
+        <path d="M12 96V34C12 21 21 12 34 12H96" opacity=".5"/>
+        <g transform="translate(30 30)">
+            <circle r="2.2" fill="currentColor" stroke="none"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(288)"/>
+        </g>
+        <path d="M46 14c6 6 12 6 18 0M14 46c6 6 6 12 0 18" opacity=".7"/>
+    </svg>
+    <svg class="corner tr" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 96V30C4 15 15 4 30 4H96"/>
+        <path d="M12 96V34C12 21 21 12 34 12H96" opacity=".5"/>
+        <g transform="translate(30 30)">
+            <circle r="2.2" fill="currentColor" stroke="none"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(72)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(144)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(216)"/>
+            <ellipse cx="0" cy="-8" rx="3.4" ry="6.2" transform="rotate(288)"/>
+        </g>
+        <path d="M46 14c6 6 12 6 18 0M14 46c6 6 6 12 0 18" opacity=".7"/>
+    </svg>
+    <svg class="corner bl" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 96V30C4 15 15 4 30 4H96"/>
+        <path d="M12 96V34C12 21 21 12 34 12H96" opacity=".5"/>
+        <path d="M30 24c-2 6-8 6-8 12 0 4 4 6 8 3 4 3 8 1 8-3 0-6-6-6-8-12z" fill="currentColor" stroke="none" opacity=".75" transform="translate(0 -2) scale(.9)"/>
+    </svg>
+    <svg class="corner br" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 96V30C4 15 15 4 30 4H96"/>
+        <path d="M12 96V34C12 21 21 12 34 12H96" opacity=".5"/>
+        <path d="M30 24c-2 6-8 6-8 12 0 4 4 6 8 3 4 3 8 1 8-3 0-6-6-6-8-12z" fill="currentColor" stroke="none" opacity=".75" transform="translate(0 -2) scale(.9)"/>
+    </svg>
+
+    <div id="bg-elements" aria-hidden="true"></div>
+
+    <main class="login-card">
+        <!-- Floral crest -->
+        <svg class="crest" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" aria-hidden="true">
+            <g transform="translate(32 30)">
+                <ellipse cx="0" cy="-12" rx="5" ry="10"/>
+                <ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(60)"/>
+                <ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(120)"/>
+                <ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(180)"/>
+                <ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(240)"/>
+                <ellipse cx="0" cy="-12" rx="5" ry="10" transform="rotate(300)"/>
+                <circle r="3.2" fill="currentColor" stroke="none"/>
+            </g>
+            <path d="M6 58c8-4 14-4 26 0 12-4 18-4 26 0" opacity=".6"/>
+        </svg>
+
+        <h1 class="header-title">An Exclusive Birthday Surprise</h1>
+
+        <div class="divider" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+        </div>
+
+        <p class="sub-header">A little world of love, memories and beautiful moments awaits you.</p>
+
+        <div class="input-group">
+            <label for="username">Your Name</label>
+            <div class="field">
+                <input type="text" id="username" placeholder="Type your name..." autocomplete="username" autocapitalize="none" spellcheck="false">
+            </div>
+        </div>
+
+        <div class="input-group">
+            <label for="password">Secret Key</label>
+            <div class="field">
+                <input type="password" id="password" placeholder="Hint: Your birth date (DD/MM/YYYY)" autocomplete="current-password">
+                <button type="button" class="toggle-pw" id="togglePw" aria-label="Show secret key" aria-pressed="false">
+                    <svg class="eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                    <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4M6.2 6.7C3.6 8.5 2 12 2 12s3.6 7 10 7c1.7 0 3.2-.4 4.5-1"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="swipe-row">
+            <button type="button" class="login-btn" id="cueUnlock" onclick="handleLogin()">Unlock Your Surprise</button>
+        </div>
+
+        <p class="error-message" id="error" role="alert" aria-live="assertive">Wait! That's not the secret key, is it? Try again! 🎀</p>
+
+        <p class="footer-text">
+            Made with love, by your favourite little brother Pratham
+            <svg class="heart" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.3 0 3.9 1.3 5.6 3.4 1.7-2.1 3.3-3.4 5.6-3.4 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21z"/></svg>
+        </p>
+    </main>
+
+    <script>
+        // Floating particles & sparkles (lightweight, capped count)
+        const bg = document.getElementById('bg-elements');
+        const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const sparkPath = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z"/></svg>';
+
+        if (!reduceMotion) {
+            for (let i = 0; i < 16; i++) {
+                const isSpark = i % 4 === 0;
+                const el = document.createElement('span');
+                el.className = isSpark ? 'spark' : 'particle';
+                const size = isSpark ? 9 + Math.random() * 7 : 3 + Math.random() * 5;
+                el.style.width = el.style.height = size + 'px';
+                el.style.left = (Math.random() * 100) + 'vw';
+                el.style.animationDuration = (14 + Math.random() * 14) + 's';
+                el.style.animationDelay = (-Math.random() * 20) + 's';
+                if (isSpark) el.innerHTML = sparkPath;
+                bg.appendChild(el);
+            }
+        }
+
+        // Password visibility toggle
+        const pwInput = document.getElementById('password');
+        const toggleBtn = document.getElementById('togglePw');
+        toggleBtn.addEventListener('click', () => {
+            const show = pwInput.type === 'password';
+            pwInput.type = show ? 'text' : 'password';
+            toggleBtn.classList.toggle('showing', show);
+            toggleBtn.setAttribute('aria-pressed', show);
+            toggleBtn.setAttribute('aria-label', show ? 'Hide secret key' : 'Show secret key');
+        });
+
+        // Submit with Enter
+        ['username', 'password'].forEach(id => {
+            document.getElementById(id).addEventListener('keydown', e => {
+                if (e.key === 'Enter') handleLogin();
+            });
+            document.getElementById(id).addEventListener('input', e => e.target.classList.remove('invalid'));
+        });
+
+        let errorTimer;
+        function showError(message, fields) {
+            const error = document.getElementById('error');
+            error.textContent = message;
+            error.style.display = 'block';
+            fields.forEach(f => f.classList.add('invalid'));
+
+            const card = document.querySelector('.login-card');
+            card.style.animation = 'none';
+            card.offsetHeight; // trigger reflow
+            card.style.animation = 'shake 0.5s ease-in-out';
+
+            clearTimeout(errorTimer);
+            errorTimer = setTimeout(() => {
+                error.style.display = 'none';
+            }, 3000);
+        }
+
+        // Login Logic (unchanged)
+        function handleLogin() {
+            // Get inputs and trim spaces
+            const user = document.getElementById('username').value.trim().toLowerCase();
+            const pass = document.getElementById('password').value.trim();
+            const userEl = document.getElementById('username');
+            const passEl = document.getElementById('password');
+
+            // Empty-field validation (UI only)
+            if (!user && !pass) {
+                showError('Please enter your name and secret key to continue. 🎀', [userEl, passEl]);
+                return;
+            }
+            if (!user) {
+                showError('Please enter your name to continue. 🎀', [userEl]);
+                return;
+            }
+            if (!pass) {
+                showError('Please enter your secret key to continue. 🎀', [passEl]);
+                return;
+            }
+
+            // Verification
+            if (user === "priyanshi" && pass === "05/12/1999") {
+                // Success redirection to welcome.html
+                window.location.href = "welcome.html";
+            } else {
+                showError("Wait! That's not the secret key, is it? Try again! 🎀", [userEl, passEl]);
+            }
+        }
+    </script>
+<script>
+/* ===================== HAND SWIPE (webcam, runs 100% in the browser) =====================
+   Swipe your open hand RIGHT -> next, LEFT -> back, UP -> bonus action (where a page has one).
+   The hand model is downloaded once to the browser and runs there with WebAssembly + the graphics chip.
+   Camera frames never leave the device.  Fallbacks: ArrowLeft / ArrowRight keys and touch swipes. */
+(function () {
+  'use strict';
+  if (window.HandSwipe) return;
+
+  var MP_BASE = 'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
+  var HAND_MODEL = 'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task';
+
+  /* ---- tuning ---- */
+  var WINDOW_MS = 650;      // a swipe must finish within this time
+  var MIN_MOVE = 0.20;      // hand must travel at least 20% of the camera frame...
+  var SIZE_FACTOR = 1.2;    // ...and at least 1.2x the width of the hand
+  var STRAIGHTNESS = 0.7;   // sideways swipes must stay fairly level (and up-swipes fairly vertical)
+  var REARM_STILL_MS = 300; // hand must settle (or leave the frame) before the next swipe counts
+  var COOLDOWN_MS = 700;
+
+  var cfg = { resolve: function () { return null; }, enabled: function () { return true; } };
+  var state = { running: false, starting: false, session: 0, blocked: false, failed: false };
+  var stream = null, video = null, landmarker = null, raf = 0, lastVT = -1;
+  var dock, dockVideo, dockDot, dockMsg, flashEl;
+  var hist = [], armed = true, lastFire = 0, stillSince = 0, lastSeen = 0, lastMsg = '';
+
+  /* ---------------- UI ---------------- */
+  var CSS = [
+    '.swipe-row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:stretch;margin-top:14px;width:100%}',
+    '.swipe-cue{position:relative;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;',
+    ' box-sizing:border-box;max-width:100%;min-height:58px;padding:12px 26px;margin:0;border-radius:20px;text-align:center;',
+    ' font-family:var(--sc-font,"Inter",system-ui,sans-serif);cursor:default;text-decoration:none;opacity:1;filter:none;',
+    ' background:var(--sc-bg,#4A1237);color:var(--sc-fg,#fff);border:2px solid var(--sc-accent,#F0CF86);',
+    ' box-shadow:0 10px 24px -10px rgba(40,10,30,.6);text-shadow:none;letter-spacing:normal;text-transform:none;',
+    ' transform:none;animation:none;overflow:visible}',
+    '.swipe-cue::before,.swipe-cue::after{display:none!important}',
+    '.swipe-row .sc-right,.swipe-row .sc-up{flex:1 1 230px}',
+    '.swipe-row .sc-left{flex:0 1 auto}',
+    '.swipe-cue:hover,.swipe-cue:active{transform:none;filter:none}',
+    '.swipe-cue .sc-kick{display:flex;align-items:center;gap:8px;font:800 .78rem/1.1 "Inter",system-ui,sans-serif;',
+    ' letter-spacing:.16em;text-transform:uppercase;color:var(--sc-accent,#F0CF86)}',
+    '.swipe-cue .sc-arr{display:inline-block;font-size:1.15rem;line-height:1;animation:scNudgeR 1.1s ease-in-out infinite}',
+    '.swipe-cue.sc-left .sc-arr{animation-name:scNudgeL}',
+    '.swipe-cue.sc-up .sc-arr{animation-name:scNudgeU}',
+    '.swipe-cue .sc-txt{display:block;font-weight:700;font-size:1.12rem;line-height:1.3;color:var(--sc-fg,#fff)}',
+    '.swipe-cue.sc-alt{background:var(--sc-bg2,#FFF6EC);color:var(--sc-fg2,#4A1237);border-color:var(--sc-fg2,#4A1237)}',
+    '.swipe-cue.sc-alt .sc-kick{color:var(--sc-fg2,#4A1237)}',
+    '.swipe-cue.sc-alt .sc-txt{color:var(--sc-fg2,#4A1237)}',
+    '@keyframes scNudgeR{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}',
+    '@keyframes scNudgeL{0%,100%{transform:translateX(0)}50%{transform:translateX(-7px)}}',
+    '@keyframes scNudgeU{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}',
+    '@media (prefers-reduced-motion:reduce){.swipe-cue .sc-arr{animation:none}}',
+
+    '#hs-dock{position:fixed;right:14px;bottom:14px;z-index:2147483000;width:150px;border-radius:14px;overflow:hidden;',
+    ' background:#2a0f24;color:#fff;border:2px solid #F0CF86;box-shadow:0 12px 28px -8px rgba(30,5,25,.65);',
+    ' font:600 12px/1.35 "Inter",system-ui,sans-serif;display:none;cursor:default}',
+    '#hs-dock.on{display:block}',
+    '#hs-dock .hs-cam{position:relative;width:100%;aspect-ratio:4/3;background:#000;display:none}',
+    '#hs-dock.live .hs-cam{display:block}',
+    '#hs-dock video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}',
+    '#hs-dock .hs-dot{position:absolute;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#F0CF86;',
+    ' border:2px solid #fff;box-shadow:0 0 10px #F0CF86;display:none}',
+    '#hs-dock .hs-msg{padding:7px 9px}',
+    '#hs-dock.hit{border-color:#7CFFB0}',
+    '#hs-flash{position:fixed;left:50%;top:50%;z-index:2147483001;pointer-events:none;width:120px;height:120px;margin:-60px 0 0 -60px;',
+    ' border-radius:50%;background:rgba(74,18,55,.88);color:#F0CF86;border:3px solid #F0CF86;display:grid;place-items:center;',
+    ' font:700 58px/1 system-ui,sans-serif;opacity:0;transform:scale(.7)}',
+    '#hs-flash.go{animation:hsFlash .7s ease-out}',
+    '@keyframes hsFlash{0%{opacity:0;transform:scale(.7)}25%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.15)}}',
+    '@media (max-width:520px){#hs-dock{width:112px;right:8px;bottom:8px;font-size:11px}}'
+  ].join('');
+
+  function injectCSS() {
+    if (document.getElementById('hs-style')) return;
+    var st = document.createElement('style');
+    st.id = 'hs-style';
+    st.textContent = CSS;
+    document.head.appendChild(st);
+  }
+  injectCSS();
+
+  function buildUI() {
+    if (dock) return;
+    injectCSS();
+
+    dock = document.createElement('div');
+    dock.id = 'hs-dock';
+    dock.setAttribute('role', 'status');
+    dock.setAttribute('aria-live', 'polite');
+    dock.innerHTML = '<div class="hs-cam"><video muted playsinline></video><span class="hs-dot"></span></div><div class="hs-msg"></div>';
+    document.body.appendChild(dock);
+    dockVideo = dock.querySelector('video');
+    dockDot = dock.querySelector('.hs-dot');
+    dockMsg = dock.querySelector('.hs-msg');
+    dock.addEventListener('click', function () {
+      if (!state.running && !state.starting) { state.blocked = false; state.failed = false; start(); }
+    });
+
+    flashEl = document.createElement('div');
+    flashEl.id = 'hs-flash';
+    flashEl.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(flashEl);
+  }
+
+  function say(text) {
+    if (!dockMsg || text === lastMsg) return;
+    lastMsg = text;
+    dockMsg.textContent = text;
+  }
+
+  function flash(dir) {
+    if (!flashEl) return;
+    flashEl.textContent = dir === 'right' ? '→' : dir === 'left' ? '←' : '↑';
+    flashEl.classList.remove('go');
+    void flashEl.offsetWidth;
+    flashEl.classList.add('go');
+  }
+
+  /* ---------------- actions ---------------- */
+  function fire(dir) {
+    if (cfg.enabled && !cfg.enabled()) return false;
+    var target = null;
+    try { target = cfg.resolve(dir); } catch (e) { target = null; }
+    if (!target) return false;
+    flash(dir);
+    if (typeof target === 'function') { target(); } else if (target.click) { target.click(); }
+    return true;
+  }
+
+  /* ---------------- swipe detection ---------------- */
+  function dist(a, b) { return Math.hypot(a.x - b.x, a.y - b.y); }
+
+  function isOpenHand(lm) {
+    var tips = [8, 12, 16, 20], pips = [6, 10, 14, 18], n = 0;
+    for (var i = 0; i < 4; i++) {
+      if (dist(lm[0], lm[tips[i]]) > dist(lm[0], lm[pips[i]]) * 1.1) n++;
+    }
+    return n >= 3;
+  }
+
+  /* lm = 21 hand landmarks (normalised 0..1) or null; t = ms. Exposed for tests. */
+  function feed(lm, t) {
+    if (!lm) {
+      if (t - lastSeen > 350) { hist.length = 0; armed = true; stillSince = 0; }
+      setDot(null);
+      say('Show your open hand ✋');
+      if (dock) dock.classList.remove('hit');
+      return null;
+    }
+    lastSeen = t;
+    var cx = 1 - (lm[0].x + lm[5].x + lm[9].x + lm[13].x + lm[17].x) / 5;   // mirrored: your right = bigger x
+    var cy = (lm[0].y + lm[5].y + lm[9].y + lm[13].y + lm[17].y) / 5;
+    var size = dist(lm[5], lm[17]);
+    setDot(cx, cy);
+    if (dock) dock.classList.add('hit');
+
+    hist.push({ t: t, x: cx, y: cy });
+    while (hist.length && t - hist[0].t > WINDOW_MS) hist.shift();
+
+    var open = isOpenHand(lm);
+    say(open ? 'Swipe your hand ← →' : 'Open your hand flat 🖐');
+
+    if (!armed) {
+      /* wait until the hand has settled (or left) so the "return" movement is not read as a swipe */
+      var first = null;
+      for (var k = 0; k < hist.length; k++) { if (t - hist[k].t <= 250) { first = hist[k]; break; } }
+      var slow = true;
+      if (first && t - first.t >= 120) {
+        var sp = Math.hypot(cx - first.x, cy - first.y) / ((t - first.t) / 1000);
+        slow = sp < 0.35;
+      }
+      if (t - lastFire > COOLDOWN_MS && slow) {
+        if (!stillSince) stillSince = t;
+        if (t - stillSince > REARM_STILL_MS) { armed = true; stillSince = 0; hist.length = 0; }
+      } else { stillSince = 0; }
+      return null;
+    }
+    if (!open) return null;
+
+    var last = hist[hist.length - 1], thr = Math.max(MIN_MOVE, SIZE_FACTOR * size), dir = null;
+    for (var i = 0; i < hist.length - 1; i++) {
+      var p = hist[i], dt = last.t - p.t;
+      if (dt < 80) continue;
+      var dx = last.x - p.x, dy = last.y - p.y;
+      if (Math.abs(dx) > thr && Math.abs(dy) < STRAIGHTNESS * Math.abs(dx)) { dir = dx > 0 ? 'right' : 'left'; break; }
+      if (-dy > thr && Math.abs(dx) < STRAIGHTNESS * Math.abs(dy)) { dir = 'up'; break; }
+    }
+    if (!dir) return null;
+    armed = false; lastFire = t; stillSince = 0; hist.length = 0;
+    fire(dir);
+    return dir;
+  }
+
+  function setDot(x, y) {
+    if (!dockDot) return;
+    if (x == null) { dockDot.style.display = 'none'; return; }
+    dockDot.style.display = 'block';
+    dockDot.style.left = (Math.max(0, Math.min(1, x)) * 100) + '%';
+    dockDot.style.top = (Math.max(0, Math.min(1, y)) * 100) + '%';
+  }
+
+  /* ---------------- camera + model ---------------- */
+  var fileset = null, mod = null, modelPromise = null;
+  function loadModel() {
+    if (modelPromise) return modelPromise;
+    modelPromise = (async function () {
+      mod = await import(MP_BASE + '/vision_bundle.mjs');
+      fileset = await mod.FilesetResolver.forVisionTasks(MP_BASE + '/wasm');
+      var make = function (delegate) {
+        return mod.HandLandmarker.createFromOptions(fileset, {
+          baseOptions: { modelAssetPath: HAND_MODEL, delegate: delegate },
+          runningMode: 'VIDEO', numHands: 1
+        });
+      };
+      try { return await make('GPU'); } catch (e) { return await make('CPU'); }
+    })();
+    modelPromise.catch(function () { modelPromise = null; });
+    return modelPromise;
+  }
+
+  async function start() {
+    if (state.running || state.starting || state.blocked) return;
+    buildUI();
+    state.starting = true;
+    var session = ++state.session;
+    dock.classList.add('on');
+    say('Starting hand swipe…');
+    try {
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) throw { name: 'NotSupportedError' };
+      var mp = loadModel();
+      mp.catch(function () {});
+      var s = await navigator.mediaDevices.getUserMedia({ video: { width: { ideal: 640 }, height: { ideal: 480 }, facingMode: 'user' }, audio: false });
+      if (session !== state.session) { s.getTracks().forEach(function (t) { t.stop(); }); return; }
+      stream = s;
+      video = dockVideo;
+      video.srcObject = s;
+      await video.play();
+      dock.classList.add('live');
+      say('Loading hand tracking…');
+      landmarker = await mp;
+      if (session !== state.session) return;
+      state.running = true; state.failed = false;
+      hist.length = 0; armed = true; lastVT = -1;
+      say('Show your open hand ✋');
+      loop(session);
+    } catch (err) {
+      if (session !== state.session) return;
+      stopCamera();
+      state.failed = true;
+      var n = err && err.name;
+      if (n === 'NotAllowedError' || n === 'NotFoundError' || n === 'NotReadableError' || n === 'SecurityError') {
+        say('Camera is off. Use the ← → keys or swipe the screen. Tap here to retry.');
+      } else if (n === 'NotSupportedError') {
+        say('No camera here. Use the ← → keys or swipe the screen.');
+      } else {
+        say('Hand tracking could not load (check internet). Use ← → keys or swipe the screen. Tap here to retry.');
+      }
+      dock.classList.add('on');
+    } finally {
+      if (session === state.session) state.starting = false;
+    }
+  }
+
+  function loop(session) {
+    if (!state.running || session !== state.session) return;
+    raf = requestAnimationFrame(function () { loop(session); });
+    if (!video || video.readyState < 2 || video.currentTime === lastVT) return;
+    lastVT = video.currentTime;
+    var now = performance.now();
+    try {
+      var res = landmarker.detectForVideo(video, now);
+      feed(res && res.landmarks && res.landmarks[0] ? res.landmarks[0] : null, now);
+    } catch (e) { /* skip a bad frame */ }
+  }
+
+  function stopCamera() {
+    state.running = false;
+    cancelAnimationFrame(raf);
+    if (stream) { stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; }
+    if (dockVideo) { try { dockVideo.pause(); } catch (e) {} dockVideo.srcObject = null; }
+    if (dock) dock.classList.remove('live');
+    setDot(null);
+  }
+
+  function stop() {
+    state.session++;
+    stopCamera();
+    state.starting = false;
+    if (dock) dock.classList.remove('on');
+  }
+
+  /* ---------------- fallbacks: keys + touch swipe ---------------- */
+  function typing(el) {
+    if (!el) return false;
+    var tag = (el.tagName || '').toLowerCase();
+    return tag === 'input' || tag === 'textarea' || tag === 'select' || el.isContentEditable;
+  }
+  document.addEventListener('keydown', function (e) {
+    if (cfg.keys === false || e.altKey || e.ctrlKey || e.metaKey || typing(e.target)) return;
+    if (e.key === 'ArrowRight') fire('right');
+    else if (e.key === 'ArrowLeft') fire('left');
+  });
+  var tx = 0, ty = 0, tt = 0;
+  document.addEventListener('touchstart', function (e) {
+    if (e.touches.length !== 1 || typing(e.target)) { tt = 0; return; }
+    tx = e.touches[0].clientX; ty = e.touches[0].clientY; tt = Date.now();
+  }, { passive: true });
+  document.addEventListener('touchend', function (e) {
+    if (!tt || !e.changedTouches.length) return;
+    var dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty, dt = Date.now() - tt;
+    tt = 0;
+    if (dt < 700 && Math.abs(dx) > 80 && Math.abs(dy) < Math.abs(dx) * 0.5) fire(dx > 0 ? 'right' : 'left');
+  }, { passive: true });
+
+  /* ---------------- public API ---------------- */
+  function watch() {
+    var want = cfg.enabled ? !!cfg.enabled() : true;
+    if (want && !state.running && !state.starting && !state.blocked && !state.failed) start();
+    else if (!want && (state.running || state.starting)) stop();
+  }
+
+  function disable() { state.blocked = true; stop(); }
+
+  function init(options) {
+    cfg.resolve = options.resolve || cfg.resolve;
+    cfg.enabled = options.enabled || cfg.enabled;
+    cfg.keys = options.keys;
+    if (options.camera === false) return;      // keys + touch swipes only (used inside the memory slideshow)
+    var boot = function () { buildUI(); watch(); setInterval(watch, 400); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+  }
+
+  /* helper: turn an existing element into a "swipe cue", keeping its original text exactly.
+     dir = 'right' | 'left' | 'up';  alt = lighter style for secondary cues. */
+  function cue(el, dir, label, alt) {
+    var arrow = dir === 'right' ? '→' : dir === 'left' ? '←' : '↑';
+    var word = dir === 'right' ? 'Swipe right' : dir === 'left' ? 'Swipe left' : 'Swipe up';
+    var txt = label != null ? label : el.textContent.replace(/\s+/g, ' ').trim();
+    el.className = 'swipe-cue sc-' + dir + (alt ? ' sc-alt' : '');
+    el.removeAttribute('style');
+    el.innerHTML = '<span class="sc-kick">' + (dir === 'left' ? '<span class="sc-arr" aria-hidden="true">' + arrow + '</span>' : '') +
+      '<span>' + word + '</span>' + (dir !== 'left' ? '<span class="sc-arr" aria-hidden="true">' + arrow + '</span>' : '') +
+      '</span><span class="sc-txt"></span>';
+    el.querySelector('.sc-txt').textContent = txt;
+    el.setAttribute('aria-label', word + ': ' + txt);
+    return el;
+  }
+
+  window.HandSwipe = { init: init, start: start, stop: stop, disable: disable, fire: fire, cue: cue, _feed: feed, _state: state,
+    _reset: function () { hist.length = 0; armed = true; lastFire = 0; stillSince = 0; lastSeen = 0; } };
+})();
+
+</script>
+<script>
+HandSwipe.cue(document.getElementById('cueUnlock'), 'right');
+HandSwipe.init({
+  enabled: function () { return true; },
+  resolve: function (dir) {
+    var s = window.__intro;
+    if (s && s.isOpen()) { return dir === 'right' ? s.next : (dir === 'left' && s.canPrev()) ? s.prev : null; }
+    return dir === 'right' ? handleLogin : null;
+  }
+});
+</script>
+<script>
+(function () {
+  var intro = document.getElementById('intro'), slides = intro.querySelectorAll('.slide'),
+      dots = intro.querySelectorAll('.dots span'), btn = document.getElementById('introGo'),
+      card = document.querySelector('.login-card'), i = 0, isOpen = true;
+  card.inert = true;
+  function render() {
+    slides.forEach(function (s, k) {
+      s.classList.toggle('is-active', k === i);
+      s.classList.toggle('is-before', k < i);
+      s.setAttribute('aria-hidden', k !== i);
+      dots[k].classList.toggle('on', k === i);
+    });
+    btn.textContent = i === slides.length - 1 ? 'Open' : 'Next';
+  }
+  function next() {
+    if (!isOpen) return;
+    if (i < slides.length - 1) { i++; render(); return; }
+    isOpen = false; card.inert = false; document.body.classList.remove('intro-on');
+    intro.classList.add('leave');
+    setTimeout(function () { intro.style.display = 'none'; }, 750);
+  }
+  function prev() { if (isOpen && i > 0) { i--; render(); } }
+  btn.addEventListener('click', next);
+  window.__intro = { isOpen: function () { return isOpen; }, canPrev: function () { return i > 0; }, next: next, prev: prev };
+})();
+</script>
+</body>
+</html>
